@@ -1,68 +1,32 @@
-# Hola, soy Erick Alvarado 👋
+# Erick Alvarado
 
-### Desarrollador de Software Junior | Backend | Mobile
+**Desarrollador de software junior · C# y .NET · Ciudad Juárez, México**
 
-Soy egresado de **Ingeniería en Desarrollo y Gestión de Software**, enfocado en desarrollo de aplicaciones móviles, APIs REST, bases de datos y pruebas de software. Actualmente busco oportunidades como **Software Developer Junior, Backend Junior, Mobile Developer, Trainee o QA Junior**.
+Desarrollo APIs REST y aplicaciones de escritorio y móviles. Trabajé más de dos años en control de materiales en Ethicon, donde daba seguimiento a inventarios y órdenes de producción. Hoy uso esa experiencia para diseñar software que ayude a quienes reciben mercancía, registran inspecciones y preparan reportes.
 
-## 💻 Tecnologías
+Soy egresado de Ingeniería en Desarrollo y Gestión de Software de la UTCJ. Busco oportunidades de **desarrollo backend .NET** en Ciudad Juárez o en modalidad remota desde México.
 
-**Lenguajes y desarrollo**  
-JavaScript · TypeScript · Node.js · Express · React Native · Expo · Python
+[LinkedIn](https://www.linkedin.com/in/erick-alvarado-5b200a1a0/) · [erick.alvarado.ing@gmail.com](mailto:erick.alvarado.ing@gmail.com)
 
-**Bases de datos**  
-PostgreSQL · SQL Server
+## Experiencia en desarrollo
 
-**Backend y APIs**  
-APIs REST · JWT · bcrypt · Multer
+**ACCEL · Recepción de mercancías e inspección de transporte**
 
-**Calidad y herramientas**  
-Git · GitHub · GitHub Actions · Jest · Supertest · ESLint · Artillery · Docker
+- Desarrollé un módulo en **C# y WPF** para cotejar facturas con listas de empaque, guardar borradores y revisar el recibo antes de finalizarlo. Usé Entity Framework Core y PostgreSQL para almacenar los borradores.
+- Implementé el registro de llegadas con **ASP.NET Core**, permisos por rol y controles para evitar duplicados. En Android desarrollé un flujo de inspección de 21 puntos con Kotlin y Jetpack Compose.
 
-## 🚀 Proyectos destacados
+**TotalGas · Automatización de reportes por turno**
 
-### 🏠 NEXUM
-Plataforma inmobiliaria móvil desarrollada con **React Native, TypeScript, Node.js, Express y PostgreSQL**.
+Desarrollé una aplicación de escritorio en **Python y Tkinter** que permitía generar reportes de ventas, compras e inventarios para una estación o procesar las 36 en una sola operación. Consulté SQL Server con pyodbc, validé los datos con pandas y actualicé plantillas de Excel con xlwings sin alterar su formato. Participé en el despliegue piloto en estaciones seleccionadas.
 
-Incluye:
-- Registro e inicio de sesión.
-- Autenticación mediante JWT.
-- Gestión de propiedades.
-- Carga de imágenes.
-- Favoritos.
-- Mapas.
-- API REST.
-- Pruebas automatizadas e integración continua.
+## Proyectos públicos
 
-🔗 [Ver repositorio](https://github.com/Jerielerick/nexum)
+### [NEXUM](https://github.com/Jerielerick/nexum) · Aplicación inmobiliaria
 
-### 📺 Recopelis
-Plataforma web IPTV/VOD desarrollada con **React, TypeScript, Vite, Firebase y HLS.js**.
+La aplicación permite explorar inmuebles en un mapa, publicar propiedades con fotografías y guardar favoritos. Desarrollé el cliente móvil con React Native, Expo y TypeScript, y la API REST con Node.js, Express y PostgreSQL.
 
-🔗 [Ver repositorio](https://github.com/Jerielerick/recopelis)
+Una [prueba de integración con Supertest](https://github.com/Jerielerick/nexum/blob/master/backend/test/properties.test.js) comprueba que la búsqueda de inmuebles cercanos rechace coordenadas inválidas. El [flujo de GitHub Actions](https://github.com/Jerielerick/nexum/blob/master/.github/workflows/ci.yml) ejecuta ESLint y las pruebas del backend con Jest.
 
-## 🧪 Experiencia práctica
+### [Recopelis](https://github.com/Jerielerick/recopelis) · Aplicación web en desarrollo
 
-He trabajado en proyectos académicos y personales aplicando:
-
-- Desarrollo frontend y móvil.
-- Construcción y consumo de APIs REST.
-- Autenticación y autorización.
-- Bases de datos relacionales.
-- Pruebas unitarias y de integración.
-- Integración continua con GitHub Actions.
-- Control de versiones con Git y GitHub.
-
-## 🎯 Actualmente
-
-- Buscando mi primera oportunidad profesional en desarrollo de software.
-- Fortaleciendo mis conocimientos de backend, bases de datos e inglés.
-- Mejorando continuamente mis proyectos y portafolio técnico.
-
-## 📫 Contacto
-
-- GitHub: [@Jerielerick](https://github.com/Jerielerick)
-- Ubicación: Ciudad Juárez, Chihuahua, México
-
----
-
-⭐ Gracias por visitar mi perfil. Estoy abierto a oportunidades junior, trainee, prácticas y proyectos de desarrollo de software.
+Trabajo en un catálogo multimedia con React, TypeScript y Firebase. El [lector de listas M3U](https://github.com/Jerielerick/recopelis/blob/main/web/src/services/m3uService.ts) extrae y clasifica las entradas del catálogo. El reproductor usa hls.js para reproducir transmisiones HLS.
